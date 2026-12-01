@@ -76,15 +76,7 @@
   "liveServer.settings.donotVerifyTags": true,
   "claudeCode.preferredLocation": "panel",
   "claudeCode.hideOnboarding": true,
-  "claudeCode.environmentVariables": [
-    {
-      "CLAUDE_CONFIG_DIR": "$HOME.claude-omniroute",
-      "ANTHROPIC_BASE_URL": "http://localhost:20128",
-      "ANTHROPIC_AUTH_TOKEN": "sk-2d40350e7a2e6312-7a51d9-b83edddb",
-      "ANTHROPIC_API_KEY": "",
-      "ANTHROPIC_MODEL": "teri ma"
-    }
-  ],
+  "claudeCode.environmentVariables": "[REDACTED]",
   "workbench.browser.searchEngine": "duckduckgo",
   "workbench.browser.openLocalhostLinks": false,
   "[tailwindcss]": {
