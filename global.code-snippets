@@ -1,0 +1,82 @@
+{
+	// Place your global snippets here. Each snippet is defined under a snippet name and has a scope, prefix, body and 
+	// description. Add comma separated ids of the languages where the snippet is applicable in the scope field. If scope 
+	// is left empty or omitted, the snippet gets applied to all languages. The prefix is what is 
+	// used to trigger the snippet and the body will be expanded and inserted. Possible variables are: 
+	// $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders. 
+	// Placeholders with the same ids are connected.
+	// Example:
+	// "Print to console": {
+	// 	"scope": "javascript,typescript",
+	// 	"prefix": "log",
+	// 	"body": [
+	// 		"console.log('$1');",
+	// 		"$2"
+	// 	],
+	// 	"description": "Log output to console"
+	// }
+	//
+	// You can also restrict snippets to specific files using include/exclude patterns:
+	// "Test snippet": {
+	// 	"scope": "javascript,typescript",
+	// 	"prefix": "test",
+	// 	"body": "test('$1', () => {\n\t$0\n});",
+	// 	"include": ["**/*.test.ts", "*.spec.ts"],
+	// 	"exclude": ["**/temp/*.ts"],
+	// 	"description": "Insert test block"
+	// }
+	"CSS Comment Divider": {
+		"scope": "css,tailwindcss,javascript,typescript",
+		"prefix": "@comdiv",
+		"body": "/* ======================================================= */"
+	},
+	"Common CSS Reset": {
+		"prefix": "@common",
+		"scope": "css",
+		"body": [
+			"* {",
+			"\tmargin: 0;",
+			"\tpadding: 0;",
+			"\toutline: 0;",
+			"\tbox-sizing: border-box;",
+			"}",
+			"a, a:hover {",
+			"\ttext-decoration: none;",
+			"\tdisplay: inline-block;",
+			"}",
+			"h1,h2,h3,h4,h5,h6,p {",
+			"\tmargin: 0;",
+			"\tpadding: 0;",
+			"\tline-height: 0.8;",
+			"}",
+			"ul,",
+			"ol {",
+			"\tlist-style-type: none;",
+			"}",
+			"body {",
+			"\tbackground-color: #181A1B;",
+			"}",
+			".container {",
+			"\twidth: 1320px;",
+			"\tmargin: 0 auto;",
+			"}"
+		],
+		"description": "Common CSS reset and base styles"
+	},
+	"JS Add Event Listner": {
+		"scope": "javascript,javascriptreact,typescript,typescriptreact",
+		"prefix": "addEventListener",
+		"body": [
+			"${1:target}.addEventListener(\"${2:event}\", (${3}) => {",
+			"\t${4:code}",
+			"})",
+		]
+	},
+	"JS Get Element by ID": {
+		"scope": "javascript,javascriptreact,typescript,typescriptreact",
+		"prefix": "getElementByID",
+		"body": [
+			"getElementByID(\"${1:ID}\")",
+		]
+	},
+}

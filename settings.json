@@ -1,0 +1,113 @@
+{
+  "github.copilot.editor.enableCodeActions": false,
+  "discord.lowerDetailsEditing": "React frying me, send help 🥹",
+  "files.autoSave": "afterDelay",
+  "open-in-browser.default": "Firefox",
+  "workbench.colorTheme": "NOMAD ANNA Dark",
+  "editor.minimap.enabled": false,
+  "editor.insertSpaces": false,
+  "editor.accessibilitySupport": "off",
+  "workbench.iconTheme": "catppuccin-mocha",
+  "accessibility.signals.lineHasError": {
+    "sound": "off",
+  },
+  "accessibility.signalOptions.volume": 0,
+  "git.enableSmartCommit": true,
+  "git.confirmSync": false,
+  "explorer.confirmDelete": false,
+  "editor.tabSize": 2,
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[css]": {
+    "editor.defaultFormatter": "vscode.css-language-features",
+  },
+  "git.openRepositoryInParentFolders": "never",
+  "explorer.confirmDragAndDrop": false,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "liveServer.settings.donotShowInfoMsg": true,
+  "editor.wrappingIndent": "deepIndent",
+  "editor.wrappingStrategy": "advanced",
+  "editor.hover.showLongLineWarning": false,
+  "css.lint.vendorPrefix": "ignore",
+  "css.lint.validProperties": ["color-adjust"],
+  "bootstrapIntelliSense": {
+    "enable": false,
+    "bsVersion": "5.3.8",
+    "useLocalFile": false,
+    "cssFilePath": "",
+    "languageSupport": [],
+    "enableHover": true,
+    "enableColorPreview": true,
+    "sortOnSave": false,
+  },
+  "sfml.externalURLs": "\"https://github.com/TeamDman/SuperFactoryManager/tree/1.21.1/examples\",\"https://github.com/TeamDman/SuperFactoryManager/tree/1.21.1/examples\",\"https://github.com/TeamDman/SuperFactoryManager/tree/1.21.1/examples\",\"https://github.com/TeamDman/SuperFactoryManager/tree/1.21.1/examples\"",
+  "sfml.SnippetActivation": "@",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "terminal.integrated.initialHint": false,
+  "files.associations": {
+    "*.css": "tailwindcss",
+    "**/output.css": "plaintext",
+  },
+  "tailwindCSS.emmetCompletions": true,
+  "[snippets]": {
+    "editor.defaultFormatter": "vscode.json-language-features",
+  },
+  "js/ts.tsserver.web.projectWideIntellisense.suppressSemanticErrors": true,
+  "chat.disableAIFeatures": true,
+  "[lua]": {
+    "editor.defaultFormatter": "yinfei.luahelper",
+  },
+  "liveServer.settings.fullReload": true,
+  "discord.removeRemoteRepository": true,
+  "editor.cursorBlinking": "expand",
+  "editor.overtypeCursorStyle": "underline",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "workbench.browser.showInTitleBar": false,
+  "workbench.navigationControl.enabled": false,
+  "workbench.layoutControl.enabled": false,
+  "workbench.activityBar.location": "top",
+  "window.commandCenter": false,
+  "editor.unicodeHighlight.allowedCharacters": {
+    "×": true,
+  },
+  "liveServer.settings.donotVerifyTags": true,
+  "claudeCode.preferredLocation": "panel",
+  "claudeCode.hideOnboarding": true,
+  "claudeCode.environmentVariables": [
+    {
+      "CLAUDE_CONFIG_DIR": "$HOME.claude-omniroute",
+      "ANTHROPIC_BASE_URL": "http://localhost:20128",
+      "ANTHROPIC_AUTH_TOKEN": "sk-2d40350e7a2e6312-7a51d9-b83edddb",
+      "ANTHROPIC_API_KEY": "",
+      "ANTHROPIC_MODEL": "teri ma"
+    }
+  ],
+  "workbench.browser.searchEngine": "duckduckgo",
+  "workbench.browser.openLocalhostLinks": false,
+  "[tailwindcss]": {
+    
+  },
+  "files.exclude": {
+    ".directory": true
+  },
+  "workbench.startupEditor": "none",
+  "editor.linkedEditing": true,
+  "security.workspace.trust.untrustedFiles": "open",
+  "editor.wordSeparators": "`~!@#$%^&*()-=+[{]}\\|;:'\",.<>/?_",
+  "markdown-mermaid.lightModeTheme": "default",
+  "markdown-mermaid.darkModeTheme": "dark",
+  "css.autoValidation": "Always",
+  "css.styleSheets": [
+    "src/**/*.css",
+    "css/**/*.css"
+  ],
+  "tailwindOCD.sortOnSave": false,
+  "nomadAnna.tailwind.mode": "smart",
+  "nomadAnna.defaultTheme": "NOMAD ANNA Dark",
+  "window.menuBarVisibility": "compact",
+  "workbench.statusBar.visible": false,
+  "js/ts.suggest.paths": false,
+}
